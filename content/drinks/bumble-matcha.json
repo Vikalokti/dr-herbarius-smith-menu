@@ -1,11 +1,14 @@
 {
   "id": "bumble-matcha",
-  "image": "/img/Напитки/Бамбл Матча.png",
-  "nameEn": "Bumble Matcha",
+  "sortOrder": 44,
   "nameRu": "Бамбл Матча",
+  "nameEn": "Bumble Matcha",
   "category": "tea-coffee",
-  "functionShort": "Sustained Energy & Focus",
+  "hidden": true,
+  "price": 390,
+  "image": "/img/Напитки/Бамбл Матча.png",
   "functionRu": "Поддерживает концентрацию, мягко тонизирует и обеспечивает длительное ощущение энергии",
+  "functionShort": "Sustained Energy & Focus",
   "fruitBase": [
     {
       "name": "Матча"
@@ -17,11 +20,9 @@
       "name": "Сироп на выбор"
     }
   ],
-  "price": 390,
   "volume": "450 мл",
   "temperature": [
     "6-10°C"
   ],
-  "whenToDrink": "В течение дня",
-  "sortOrder": 44
+  "whenToDrink": "В течение дня"
 }
