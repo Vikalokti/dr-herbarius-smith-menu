@@ -1,11 +1,14 @@
 {
   "id": "bumble-coffee",
-  "image": "/img/Напитки/Колд Брю Бамбл.png",
-  "nameEn": "Cold Brew Bumble",
+  "sortOrder": 41,
   "nameRu": "Колд Брю Бамбл",
+  "nameEn": "Cold Brew Bumble",
   "category": "tea-coffee",
-  "functionShort": "Gentle Tonic & Mental Clarity",
+  "hidden": true,
+  "price": 390,
+  "image": "/img/Напитки/Колд Брю Бамбл.png",
   "functionRu": "Мягко тонизирует, помогает сохранять концентрацию и поддерживает ясность мышления",
+  "functionShort": "Gentle Tonic & Mental Clarity",
   "fruitBase": [
     {
       "name": "Колд Брю Кофе"
@@ -17,11 +20,9 @@
       "name": "Сироп на выбор"
     }
   ],
-  "price": 390,
   "volume": "450 мл",
   "temperature": [
     "6-10°C"
   ],
-  "whenToDrink": "В течение дня",
-  "sortOrder": 41
+  "whenToDrink": "В течение дня"
 }
