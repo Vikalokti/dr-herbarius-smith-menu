@@ -1,11 +1,13 @@
 {
   "id": "tropical-vita",
-  "image": "/img/Напитки/Тропический витамин.png",
-  "nameEn": "Tropical Vita",
+  "sortOrder": 2,
   "nameRu": "Тропический витамин",
+  "nameEn": "Tropical Vita",
   "category": "vitamins",
-  "functionShort": "Comprehensive Vitamin Support",
+  "price": 790,
+  "image": "/img/Напитки/Тропический витамин.png",
   "functionRu": "Манго, маракуйя и ананас — солнечная энергия тропических фруктов в одном стакане",
+  "functionShort": "Comprehensive Vitamin Support",
   "ingredients": "Мякоть маракуйи, мякоть манго, сироп манго, сироп агавы, ароматическая вода персика, ананас, кокосовая вода, банан",
   "activeComponents": [
     "Vit C",
@@ -14,14 +16,13 @@
     "Фруктовые ферменты",
     "Растительные антиоксиданты"
   ],
-  "volume": "450 мл",
-  "price": 790,
   "calories": 360,
+  "volume": "450 мл",
   "temperature": [
+    "65-70°C",
     "17-24°C",
     "6-10°C"
   ],
   "whenToDrink": "В течение дня",
-  "hasBoosters": true,
-  "sortOrder": 2
+  "hasBoosters": true
 }
