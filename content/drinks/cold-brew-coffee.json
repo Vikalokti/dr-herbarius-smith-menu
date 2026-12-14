@@ -1,21 +1,22 @@
 {
   "id": "cold-brew-coffee",
-  "image": "/img/Напитки/Колд Брю кофе.png",
-  "nameEn": "Cold Brew Coffee",
+  "sortOrder": 40,
   "nameRu": "Колд Брю Кофе",
+  "nameEn": "Cold Brew Coffee",
   "category": "tea-coffee",
-  "functionShort": "Gentle Tonic & Mental Clarity",
+  "price": 390,
+  "image": "/img/Напитки/Колд Брю кофе.png",
   "functionRu": "Мягко тонизирует, помогает сохранять концентрацию и поддерживает ясность мышления",
+  "functionShort": "Gentle Tonic & Mental Clarity",
   "fruitBase": [
     {
       "name": "100 % арабика из Эфиопии, деликатный кофе холодного настоя с ярким ароматом банана и лесного ореха"
     }
   ],
-  "price": 390,
   "volume": "450 мл",
   "temperature": [
-    "6-10°C"
+    "6-10°C",
+    "65–70°C"
   ],
-  "whenToDrink": "В течение дня",
-  "sortOrder": 40
+  "whenToDrink": "В течение дня"
 }
