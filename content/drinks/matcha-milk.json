@@ -1,11 +1,14 @@
 {
   "id": "matcha-milk",
-  "image": "/img/Напитки/Матча Латте.png",
-  "nameEn": "Matcha Latte",
+  "sortOrder": 46,
   "nameRu": "Матча Латте",
+  "nameEn": "Matcha Latte",
   "category": "tea-coffee",
-  "functionShort": "Sustained Energy & Focus",
+  "hidden": true,
+  "price": 390,
+  "image": "/img/Напитки/Матча Латте.png",
   "functionRu": "Поддерживает концентрацию, мягко тонизирует и обеспечивает длительное ощущение энергии",
+  "functionShort": "Sustained Energy & Focus",
   "fruitBase": [
     {
       "name": "Матча"
@@ -14,11 +17,9 @@
       "name": "Молоко на выбор (банановое, миндальное, кокосовое)"
     }
   ],
-  "price": 390,
   "temperature": [
     "65-70°C",
     "6-10°C"
   ],
-  "whenToDrink": "В течение дня",
-  "sortOrder": 46
+  "whenToDrink": "В течение дня"
 }
