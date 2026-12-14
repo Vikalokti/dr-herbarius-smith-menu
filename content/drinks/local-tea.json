@@ -1,11 +1,14 @@
 {
   "id": "local-tea",
-  "image": "/img/Напитки/Локал Чай.png",
-  "nameEn": "Local Tea",
+  "sortOrder": 48,
   "nameRu": "Локал Чай",
+  "nameEn": "Local Tea",
   "category": "tea-coffee",
-  "functionShort": "Refreshment & Hydration",
+  "hidden": true,
+  "price": 390,
+  "image": "/img/Напитки/Локал Чай.png",
   "functionRu": "Освежает, поддерживает водный баланс и сохраняет ощущение лёгкости",
+  "functionShort": "Refreshment & Hydration",
   "fruitBase": [
     {
       "name": "Краснодарский чай"
@@ -17,11 +20,9 @@
       "name": "Мёд разнотравье"
     }
   ],
-  "price": 390,
   "temperature": [
     "65-70°C",
     "6-10°C"
   ],
-  "whenToDrink": "В течение дня",
-  "sortOrder": 48
+  "whenToDrink": "В течение дня"
 }
