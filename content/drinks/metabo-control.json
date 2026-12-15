@@ -4,7 +4,7 @@
   "nameRu": "Метабо Контроль",
   "nameEn": "Metabo Control",
   "category": "microbiota",
-  "hidden": true,
+  "hidden": false,
   "price": 890,
   "image": "/img/Metabo Control.png",
   "functionRu": "Метаболический баланс, контроль аппетита и поддержка энергетического обмена",
